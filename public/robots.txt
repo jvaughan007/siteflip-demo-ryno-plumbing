@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ryno-plumbing-llc.siteflip.dev/sitemap.xml
